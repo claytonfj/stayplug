@@ -833,7 +833,8 @@
       "instagram": "sixecks",
       "site": "https://sixecks.com",
       "logo": "logos/sixecks.png",
-      "currency": "USD"
+      "currency": "USD",
+      "shopify": true
     },
     {
       "id": "skyind",
@@ -1937,5 +1938,5 @@
       "currency": "EUR"
     }
   ],
-  "updatedAt": "2026-11-28T12:52:42.313Z"
+  "updatedAt": "2026-11-29T13:05:52.454Z"
 }
