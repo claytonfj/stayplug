@@ -853,7 +853,7 @@
       "site": "https://grimykids.com",
       "logo": "logos/grimy-kids.png",
       "currency": "USD",
-      "shopify": false
+      "shopify": true
     },
     {
       "id": "feelalive",
@@ -1939,5 +1939,5 @@
       "currency": "EUR"
     }
   ],
-  "updatedAt": "2026-12-17T10:55:13.680Z"
+  "updatedAt": "2026-12-18T10:30:14.301Z"
 }
