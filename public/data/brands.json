@@ -1638,7 +1638,7 @@
       "site": "https://armynoisy.com",
       "logo": "logos/army-noisy.png",
       "currency": "EUR",
-      "shopify": true
+      "shopify": false
     },
     {
       "id": "a-ez",
@@ -1939,5 +1939,5 @@
       "currency": "EUR"
     }
   ],
-  "updatedAt": "2026-12-20T10:05:21.338Z"
+  "updatedAt": "2026-12-21T11:40:47.950Z"
 }
