@@ -835,7 +835,7 @@
       "site": "https://sixecks.com",
       "logo": "logos/sixecks.png",
       "currency": "USD",
-      "shopify": true
+      "shopify": false
     },
     {
       "id": "skyind",
@@ -1939,5 +1939,5 @@
       "currency": "EUR"
     }
   ],
-  "updatedAt": "2026-12-23T11:21:11.010Z"
+  "updatedAt": "2026-12-24T11:20:09.927Z"
 }
